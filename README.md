@@ -1,23 +1,48 @@
 # OpenCreator
 
-A local-first workspace for independent content creators and community managers to organise campaigns, track content, record referrals, and review performance.
+OpenCreator is a local-first workspace for independent content creators and community managers. It brings campaign planning, content tracking, referral records, and basic performance metrics into one small application.
 
-## Status
+## Features
 
-Initial project setup. The first release is being developed in the open.
+- Create campaigns and track their status, platform, start date, and notes.
+- Add content items to campaigns and track their publishing status.
+- Record impressions, likes, comments, shares, and clicks for each post.
+- View aggregate impressions and engagement rate.
+- Record referral sources, referral counts, and conversions.
+- Store workspace data in a local SQLite database.
 
-## Planned features
+## Run locally
 
-- Campaign planning and status tracking
-- Content calendar and post tracking
-- Engagement and performance analytics
-- Referral tracking
-- Local SQLite storage
+Requires Python 3.10 or newer.
+
+```bash
+git clone https://github.com/Veeekthorr/opencreator.git
+cd opencreator
+python -m venv .venv
+# macOS/Linux:
+source .venv/bin/activate
+# Windows:
+# .venv\\Scripts\\activate
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The app creates `opencreator.db` in the working directory on first launch. The database is excluded from Git by `.gitignore`.
+
+## Run tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Privacy
+
+The app is designed for local use and stores records in a SQLite database on the machine running it. It does not require an OpenCreator account or send data to an OpenCreator server. If you host the app elsewhere, check the hosting provider's data and storage policies.
 
 ## Contributing
 
-Issues, bug reports, and focused pull requests are welcome. See CONTRIBUTING.md for development notes.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Issues, bug reports, and focused pull requests are welcome.
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
