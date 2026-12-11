@@ -1,14 +1,16 @@
 # OpenCreator
 
-OpenCreator is a local-first workspace for independent content creators and community managers. It brings campaign planning, content tracking, referral records, and basic performance metrics into one small application.
+OpenCreator is a local-first workspace for independent content creators and community managers. It brings campaign planning, content tracking, referral records, and basic performance reporting into one application.
 
 ## Features
 
-- Create campaigns and track their status, platform, start date, and notes.
-- Add content items to campaigns and track their publishing status.
+- Create campaigns and track platform, status, start date, and notes.
+- Add content items to campaigns and track publishing status.
 - Record impressions, likes, comments, shares, and clicks for each post.
-- View aggregate impressions and engagement rate.
-- Record referral sources, referral counts, and conversions.
+- View total performance metrics and an impressions-over-time chart.
+- Filter content by campaign and publishing status.
+- Record referral sources, referrals, and conversions.
+- Export campaigns, content, and referral records as CSV files.
 - Store workspace data in a local SQLite database.
 
 ## Run locally
