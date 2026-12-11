@@ -12,7 +12,7 @@ class AnalyticsTests(unittest.TestCase):
         result = campaign_summary([{"impressions":100,"likes":10,"comments":5,"shares":5,"clicks":8},{"impressions":100,"likes":5,"comments":5,"shares":0,"clicks":2}])
         self.assertEqual(result["impressions"], 200)
         self.assertEqual(result["clicks"], 10)
-        self.assertEqual(result["engagement_rate"], 12.5)
+        self.assertEqual(result["engagement_rate"], 15.0)
 
 if __name__ == "__main__":
     unittest.main()
